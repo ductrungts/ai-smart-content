@@ -1,0 +1,53 @@
+.ai-stat-card {
+    background:#fff;
+    padding:15px 20px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    min-width:120px;
+    text-align:center;
+    font-size:13px;
+    box-shadow:0 1px 2px rgba(0,0,0,0.05);
+}
+
+.ai-stat-card strong {
+    font-size:20px;
+    display:block;
+    margin-top:5px;
+}
+
+.ai-stat-card.pending { border-left:4px solid #f0ad4e; }
+.ai-stat-card.processing { border-left:4px solid #5bc0de; }
+.ai-stat-card.retry { border-left:4px solid #ff9800; }
+.ai-stat-card.done { border-left:4px solid #4caf50; }
+.ai-stat-card.failed { border-left:4px solid #f44336; }
+.ai-stat-card.rate { border-left:4px solid #0073aa; }
+.status-pending { color:#f0ad4e; font-weight:600; }
+.status-processing { color:#0073aa; font-weight:600; }
+.status-done { color:#4caf50; font-weight:600; }
+.status-permanent_failed { color:#f44336; font-weight:600; }
+
+/* v2 */
+.ai-tab-content {
+    display: none;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    border-top: none;
+}
+
+.ai-tab-content.active {
+    display: block;
+}
+
+.ai-tabs {
+    margin-bottom: 0;
+}
+
+.ai-settings-wrap textarea {
+    font-family: monospace;
+    background: #f9f9f9;
+}
+
+.ai-settings-wrap th {
+    width: 220px;
+}
